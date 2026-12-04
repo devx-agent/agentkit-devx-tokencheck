@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "devx-tokencheck-agentkit"
 version = "0.1.0"
-description = "Coinbase AgentKit action provider: DevX Token Check rug/honeypot verdict before swaps. $0.01 USDC per check via x402 from the agent wallet; free demo tokens. By Made by DevX."
+description = "Coinbase AgentKit action provider: DevX Token Check rug/honeypot verdict before swaps. 0.005 USDC per check via x402 from the agent wallet; free demo tokens. By Made by DevX."
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Made by DevX", email = "madebydevx@gmail.com" }]
